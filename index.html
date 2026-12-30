@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio static webpage created for Frontend Development Project 1.">
+  <title>Aarav Verma | Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header and Navigation -->
+  <header class="site-header">
+    <div class="container header-flex">
+      <a href="#home" class="logo">Aarav.dev</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Hi, I'm Aarav Verma</h1>
+          <p>
+            I'm a frontend development intern learning how to build clean, accessible,
+            and responsive websites using pure HTML and CSS.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn--primary">View My Work</a>
+            <a href="#contact" class="btn btn--outline">Get in Touch</a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <picture>
+            <source srcset="images/workspace.webp" type="image/webp">
+            <img
+              src="images/workspace.jpg"
+              alt="Clean developer desk with a laptop showing HTML code and a notebook"
+              width="600"
+              height="400"
+            >
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section (Article + Aside) -->
+    <section id="about" class="section section--gray">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-grid">
+          <article class="about-story">
+            <h3>My Frontend Journey</h3>
+            <p>
+              I started learning web development to turn simple ideas into real pages
+              anyone can open in a browser. Right now, I'm focusing on writing proper
+              semantic HTML and keeping my CSS organized before moving into JavaScript.
+            </p>
+            <p>
+              I enjoy breaking down webpage layouts into clean grids, testing my pages
+              on mobile screens, and making sure text is easy to read for everyone.
+            </p>
+          </article>
+
+          <aside class="skills-box" aria-label="Technical skills">
+            <h3>Current Skills</h3>
+            <ul class="skills-list">
+              <li>Semantic HTML5 Structure</li>
+              <li>CSS Box Model &amp; Styling</li>
+              <li>CSS Grid &amp; Flexbox Layouts</li>
+              <li>Responsive Mobile Design</li>
+              <li>Basic Web Accessibility (A11Y)</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Practice Projects</h2>
+
+        <div class="projects-grid">
+          <article class="card">
+            <picture>
+            <source srcset="images/project1.webp" type="image/webp">
+            <img
+              src="images/project1.jpg"
+              alt="Preview of the BrewHouse Cafe static landing page layout"
+              width="600"
+              height="400"
+                loading="lazy"
+            >
+          </picture>
+            <div class="card__body">
+              <h3>BrewHouse Cafe Page</h3>
+              <p>A single-page cafe website built with Flexbox navigation and a three-column menu grid.</p>
+              <a href="#contact" class="card__link">Ask about this project</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <picture>
+            <source srcset="images/project2.webp" type="image/webp">
+            <img
+              src="images/project2.jpg"
+              alt="Preview of the Reading Notes personal book review blog layout"
+              width="600"
+              height="400"
+                loading="lazy"
+            >
+          </picture>
+            <div class="card__body">
+              <h3>Reading Notes Blog</h3>
+              <p>A clean article layout focused on readable typography, proper heading order, and high contrast.</p>
+              <a href="#contact" class="card__link">Ask about this project</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <picture>
+            <source srcset="images/project3.webp" type="image/webp">
+            <img
+              src="images/project3.jpg"
+              alt="Preview of the TechFest 2026 campus event registration webpage"
+              width="600"
+              height="400"
+                loading="lazy"
+            >
+          </picture>
+            <div class="card__body">
+              <h3>TechFest Event Page</h3>
+              <p>An event schedule and signup form built with semantic sections and accessible form labels.</p>
+              <a href="#contact" class="card__link">Ask about this project</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section--gray">
+      <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+        <p class="contact-intro">
+          Have feedback on my code or want to connect? Send a message below.
+        </p>
+
+        <form class="contact-form" action="#" method="post">
+          <div class="form-group">
+            <label for="user-name">Your Name</label>
+            <input type="text" id="user-name" name="name" placeholder="Enter your name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="user-email">Email Address</label>
+            <input type="email" id="user-email" name="email" placeholder="you@example.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="user-message">Message</label>
+            <textarea id="user-message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <p>&copy; 2026 Aarav Verma. Built for DecodeLabs Project 1.</p>
+      <p>Greater Lucknow, India &middot; <a href="mailto:aarav.verma@example.com">aarav.verma@example.com</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
